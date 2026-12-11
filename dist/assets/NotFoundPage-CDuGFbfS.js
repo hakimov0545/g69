@@ -1,0 +1,6 @@
+import{j as e}from"./query-BpJ3Loq7.js";import{c as t,p as s}from"./index-BoxIT9gm.js";import{L as a}from"./vendor-DO45KbQ9.js";import"./antd-hMcygwhd.js";/**
+ * @license lucide-react v0.475.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const o=[["path",{d:"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8",key:"5wwlr5"}],["path",{d:"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z",key:"1d0kgt"}]],r=t("House",o),m=()=>e.jsxs("div",{className:"mx-auto flex min-h-[65vh] max-w-xl flex-col items-center justify-center px-4 text-center",children:[e.jsx("div",{className:"mb-4 flex h-16 w-16 items-center justify-center rounded-2xl border border-violet-500/35 bg-violet-500/15 text-violet-300",children:e.jsx(s,{className:"h-8 w-8"})}),e.jsx("h1",{className:"mb-2 font-display text-4xl font-bold text-white",children:"404 — Level Not Found"}),e.jsx("p",{className:"mb-6 text-sm text-slate-400",children:"This sector of GameVerse hasn’t been discovered yet. Let’s warp back to base."}),e.jsxs(a,{to:"/",className:"gv-btn-primary inline-flex items-center gap-2 rounded-xl px-6 py-2.5 text-sm font-semibold text-white",children:[e.jsx(r,{className:"h-4 w-4"}),e.jsx("span",{children:"Return Home"})]})]});export{m as NotFoundPage};

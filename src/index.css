@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #07080d;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 15% -10%, rgba(139, 92, 246, 0.14), transparent 60%),
+    radial-gradient(ellipse 70% 45% at 85% 0%, rgba(56, 189, 248, 0.1), transparent 55%);
+  color: #f1f5f9;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090b12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #23283d;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8b5cf6;
+}
+
+/* Reusable GameVerse glass & neon utilities */
+@layer components {
+  .gv-glass {
+    background: rgba(18, 21, 33, 0.72);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .gv-card {
+    background: linear-gradient(180deg, rgba(22, 26, 42, 0.85) 0%, rgba(13, 16, 27, 0.95) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.28s ease,
+      box-shadow 0.28s ease;
+  }
+
+  .gv-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(139, 92, 246, 0.45);
+    box-shadow: 0 18px 40px -15px rgba(0, 0, 0, 0.85), 0 0 24px -6px rgba(139, 92, 246, 0.35);
+  }
+
+  .gv-neon-text {
+    background: linear-gradient(135deg, #ffffff 0%, #c4b5fd 45%, #38bdf8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .gv-btn-primary {
+    background: linear-gradient(135deg, #7c3aed 0%, #3b82f6 100%);
+    box-shadow: 0 0 20px rgba(124, 58, 237, 0.35);
+    transition: all 0.22s ease;
+  }
+
+  .gv-btn-primary:hover {
+    filter: brightness(1.12);
+    box-shadow: 0 0 28px rgba(139, 92, 246, 0.55);
+    transform: translateY(-1px);
+  }
+}
+
+/* Ant Design dark theme fine-tuning */
+.ant-modal-content {
+  background: #111420 !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8) !important;
+}
+
+.ant-modal-header {
+  background: transparent !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+.ant-drawer-content {
+  background: #0d101b !important;
+}
+
+.ant-select-dropdown {
+  background: #141827 !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+}
+
+.ant-pagination-item {
+  background: #121521 !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.ant-pagination-item-active {
+  border-color: #8b5cf6 !important;
+  background: rgba(139, 92, 246, 0.16) !important;
+}
